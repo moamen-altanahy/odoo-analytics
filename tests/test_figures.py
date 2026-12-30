@@ -59,7 +59,9 @@ def test_sales_total_moves_by_the_invoice_amount(client, posted_invoice):
     assert before["sales_total"] >= 1000.0
 
 
-def test_profit_margin_is_a_percentage_of_real_income(client):
+def test_profit_margin_is_a_percentage_of_real_income(client, posted_invoice):
+    # the fixture matters: a fresh Odoo with no demo data has no income at all, so this test
+    # needs an invoice of its own before it can say anything about revenue
     profit = profit_figures(client, "90d")
     assert profit["revenue"] > 0
     assert -100 <= profit["margin_percent"] <= 100
