@@ -38,7 +38,7 @@ reads that file and says so; it is not connected to a running Odoo.
 
 ## Recorded run
 
-[`docs/odoo-sync (4).mp4`](<docs/odoo-sync (4).mp4>) - the figures read from a local Odoo 18 with the
+[`docs/odoo-sync.mp4`](docs/odoo-sync.mp4) - the figures read from a local Odoo 18 with the
 Egyptian chart, test data only.
 
 ## Tests
