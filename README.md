@@ -36,6 +36,11 @@ The snapshot carries `snapshot_taken_at`, `source: "odoo"` and the Odoo server v
 reader can tell it was exported from a real instance at a particular moment. The public demo
 reads that file and says so; it is not connected to a running Odoo.
 
+## Recorded run
+
+[`docs/odoo-sync (4).mp4`](<docs/odoo-sync (4).mp4>) - the figures read from a local Odoo 18 with the
+Egyptian chart, test data only.
+
 ## Tests
 
 `pytest -m odoo` runs against a live instance and skips without `ODOO_*`. The CI job starts the
